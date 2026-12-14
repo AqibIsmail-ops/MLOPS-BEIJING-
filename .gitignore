@@ -7,3 +7,4 @@ models/
 mlruns/
 mlartifacts/
 mlflow.db
+models/*.joblib
